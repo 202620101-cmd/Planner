@@ -1,0 +1,24 @@
+{
+  "name": "플래너",
+  "short_name": "플래너",
+  "description": "루틴, 할 일, 일정, 일기, 버킷리스트, 독후감과 메모를 관리하는 플래너",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
